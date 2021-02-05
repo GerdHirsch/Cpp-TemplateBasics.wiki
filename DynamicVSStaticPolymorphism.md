@@ -25,5 +25,14 @@ The advantage is that there is no overhead in terms of memory or runtime.
 Even function calls can be avoided by inline.   
 The disadvantage is that no other implementation can be chosen at runtime.
 ## Dynamisation of static polymorphism
-But what to do when the decision for templates has been made and subsequently some use cases arise
-that make it necessary to exchange the implementations at runtime?
+But what to do when the decision for templates has been made   
+and subsequently some use cases arise that make it necessary to exchange the implementations at runtime?
+
+We don't want to throw the whole design overboard and make everything more or less new.  
+With a simple adapter, it is possible to exchange the previous implementations at runtime.  
+This is also an example of how more properties can be added to a class non-invasively.  
+
+![DynamisedStaticPolymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/DynamisedStaticPolymorpism.png)
+
+With this design, there is no greater overhead than with "normal" dynamic polymorphism.
+But the individual components are much better decoupled.
