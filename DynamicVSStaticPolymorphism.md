@@ -39,7 +39,8 @@ This is also an example of how more properties can be added to a class non-invas
 ![DynamisedStaticPolymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/DynamisedStaticPolymorpism.png)
 
 With this design, there is no greater overhead than with "normal" dynamic polymorphism.
-But the individual components are much better decoupled.
+But the individual components are much better decoupled.   
+This leads to the consideration of choosing this design in general.
 
 see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/Adapter.hpp)   
 and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/DemoDynamisedStaticPolymorphism.cpp)
