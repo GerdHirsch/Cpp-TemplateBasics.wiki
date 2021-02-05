@@ -1,7 +1,7 @@
 # Polymorphism
 Polymorphism is based on abstractions.  
 In this example, we assume a concrete component   
-that is responsible for one thing Single Responsibility Principle SRP   
+that is responsible for one thing (Single Responsibility Principle SRP)   
 and delegates everything else to its environment.  
 The collaboration is always based on a contract (design by contract).  
 The design has the Open Closed Principle OCP as its goal.  
