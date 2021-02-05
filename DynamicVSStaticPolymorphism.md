@@ -14,6 +14,8 @@ This design is necessary if the environment must be exchangeable at runtime.
 
 ![Dynamic Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/Dynamic.png)
 
+see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/DynamicPolymorphism.hpp)   
+and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/DemoDynamicPolymorphism.cpp)   
 The disadvantage is a small runtime and memory requirement overhead.
 ## Static Polymorphism
 Another type is static polymorphism and is based on templates.  
@@ -21,6 +23,8 @@ The abstraction is represented as a template parameter.
 This design can be selected if the environment variant can be selected at compile time
 ![Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/Static.png)
 
+see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/StaticPolymorphism.hpp)   
+and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/DemoStaticPolymorphism.cpp)   
 The advantage is that there is no overhead in terms of memory or runtime.  
 Even function calls can be avoided by inline.   
 The disadvantage is that no other implementation can be chosen at runtime.
@@ -36,3 +40,6 @@ This is also an example of how more properties can be added to a class non-invas
 
 With this design, there is no greater overhead than with "normal" dynamic polymorphism.
 But the individual components are much better decoupled.
+
+see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/Adapter.hpp)   
+and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/DemoDynamisedStaticPolymorphism.cpp)
