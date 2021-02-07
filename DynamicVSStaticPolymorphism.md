@@ -5,7 +5,7 @@ that is responsible for one thing (Single Responsibility Principle SRP)
 and delegates everything else to its environment.  
 The collaboration is always based on a contract (design by contract).  
 The design has the Open Closed Principle OCP as its goal.  
-This means that the component can be used in different environments without having to change it.
+This means that the component can be used in different environments without having to be changed
 ## Dynamic Polymorphism
 One type of polymorphism in C++ is called dynamic polymorphism.  
 It is based on base classes with virtual functions.  
