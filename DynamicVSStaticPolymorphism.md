@@ -79,7 +79,7 @@ The overhead is no greater than with "normal" dynamic polymorphism
 because only the operations of the adapter are virtual   
 and the methods of the implementations can be inlined.
 
-One might be inclined to use this design in general.
+One might be inclined to use this design in general.   
 This is also an example of how more properties can be added to a class non-invasively.  
 
 ![DynamisedStaticPolymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/DynamisedStaticPolymorpism.png)
