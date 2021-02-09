@@ -21,5 +21,5 @@ when the decision has been made for static polymorphism
 and then some use cases occur that make it necessary to exchange the variants at runtime?   
 We don't want to throw away the whole design and make everything more or less new, do we?
 
-[Dynamisation of Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamisation-of-Static-Polymorphism)   
-[Dynamic Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamic-Polymorphism)   
+[next Dynamisation of Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamisation-of-Static-Polymorphism)   
+[previous Dynamic Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamic-Polymorphism)   
