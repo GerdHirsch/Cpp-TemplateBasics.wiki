@@ -1,4 +1,6 @@
-With a simple adapter we can easily dynamise template-based design without changing the existing classes.  
+With a simple adapter we can easily dynamise 
+[template-based Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamic-Polymorphism)
+design without changing the existing classes.  
 Only the application looks slightly different.
 
 You need an abstract base class  
