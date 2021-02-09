@@ -16,8 +16,10 @@ The disadvantage is that the variant cannot be exchanged at runtime.
 see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/StaticPolymorphism.hpp)   
 and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/DemoStaticPolymorphism.cpp)   
 
-
 But what to do  
 when the decision has been made for static polymorphism   
 and then some use cases occur that make it necessary to exchange the variants at runtime?   
 We don't want to throw away the whole design and make everything more or less new, do we?
+
+[Dynamisation of Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamisation-of-Static-Polymorphism)   
+[Dynamic Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamic-Polymorphism)   
