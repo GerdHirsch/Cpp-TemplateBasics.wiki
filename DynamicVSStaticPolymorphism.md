@@ -14,7 +14,7 @@ Collaboration is always based on a contract (design by contract).
 The design has the Open Closed Principle OCP as its goal.  
 This means that the component can be used in different environments without having to be changed
 
-[Dynamic Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamic-Polymorphism)
+[next Dynamic Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamic-Polymorphism)
 
 [Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Static-Polymorphism)
 
