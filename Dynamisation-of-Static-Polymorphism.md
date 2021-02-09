@@ -3,7 +3,7 @@ With a simple adapter we can easily dynamise
 design without changing the existing classes.  
 Only the application looks slightly different.
 
-You need an abstract base class  
+You need an abstract base class like in [Dynamic Polymorphism Design](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Dynamic-Polymorphism)   
 that defines the interface expected by the component as virtual functions   
 and an adapter template that inherits from this base class.   
 The template parameter of the adapter in turn represents the abstraction of the variants.    
