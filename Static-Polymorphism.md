@@ -13,6 +13,7 @@ The disadvantage is that the variant cannot be exchanged at runtime.
 
 ![Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/Static.png)
 
+
 see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/StaticPolymorphism.hpp)   
 and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/DemoStaticPolymorphism.cpp)   
 
