@@ -27,7 +27,7 @@ This is also an example of how more properties can be added to a class non-invas
 see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/Adapter.hpp)   
 and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/DemoDynamisedStaticPolymorphism.cpp)
 
-The adapter can also be implemented via inheritance
+The adapter can also be implemented via inheritance  
 see the [C++ Implementation of the Example by Inheritance](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/AdapterByInheritance.hpp)  
 and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/DemoDynamisedStaticPolymorphismByInheritance.cpp)
 
