@@ -11,7 +11,7 @@ and the messages to the abstractions can be inlined, which is the advantage.
 
 The disadvantage is that the variant cannot be exchanged at runtime.   
 
-![Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/Static.png)
+![Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/Diagrams/Static.png)
 
 
 see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/StaticPolymorphism.hpp)   
