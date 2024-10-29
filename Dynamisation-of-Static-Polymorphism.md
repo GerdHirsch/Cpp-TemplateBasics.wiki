@@ -24,7 +24,7 @@ This is also an example of how more properties can be added to a class non-invas
 
 ![DynamisedStaticPolymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/Diagrams/DynamisedStaticPolymorpism.png)
 
-see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/Adapter.hpp)   
+see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/Adapter.hpp)   
 and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/DemoDynamisedStaticPolymorphism.cpp)
 
 [previous Static Polymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/wiki/Static-Polymorphism)
