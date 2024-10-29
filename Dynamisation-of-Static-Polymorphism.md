@@ -22,7 +22,7 @@ and the methods of the implementations can be inlined.
 One might be inclined to use this design in general.   
 This is also an example of how more properties can be added to a class non-invasively.  
 
-![DynamisedStaticPolymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/Diagrams/DynamisedStaticPolymorpism.png)
+![DynamisedStaticPolymorphism](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/Diagrams/DynamisedStaticPolymorpism.png)
 
 see the [C++ Implementation of the Example](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymophism/src/Adapter.hpp)   
 and the [usage](https://github.com/GerdHirsch/Cpp-TemplateBasics/blob/master/DynamicVSStaticPolymorphism/src/DemoDynamisedStaticPolymorphism.cpp)
